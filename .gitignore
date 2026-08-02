@@ -1,0 +1,23 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/crash.log
+**/*.auto.tfvars
+
+# Build artifacts (regenerated from lambda/*.py)
+**/build/
+
+# Secrets — never commit real values, only *.example templates
+**/cfg.json
+**/.env
+**/secrets.toml
+!**/secrets.toml.example
+
+# Python
+**/__pycache__/
+**/*.pyc
+
+# OS
+.DS_Store
