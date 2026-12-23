@@ -105,9 +105,9 @@ def _fetch(cfg):
 
 def lambda_handler(event, context):
     started = datetime.datetime.now(datetime.timezone.utc)
-    cfg = _get_config()
 
     try:
+        cfg = _get_config()
         data, source = _fetch(cfg)
     except Exception as e:
         _metric("PollFailure", 1)
